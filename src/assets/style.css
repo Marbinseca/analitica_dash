@@ -1,0 +1,220 @@
+/* ===== Base oscura ===== */
+body {
+    font-family: Arial, Helvetica, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #f5f5f5;
+}
+
+.lead {
+    color: #b0b0b0;
+}
+
+hr {
+    border-color: #333333;
+}
+
+/* ===== Navegación del sidebar (forzando Bootstrap) ===== */
+.sidebar-nav .nav-link {
+    color: #e0e0e0 !important;
+    background-color: transparent !important;
+    border-radius: 6px;
+    margin-bottom: 0.25rem;
+    padding: 0.5rem 0.75rem;
+}
+
+.sidebar-nav .nav-link:hover {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+}
+
+.sidebar-nav .nav-link.active {
+    background-color: #d32f2f !important;
+    color: #ffffff !important;
+}
+
+.sidebar-nav .nav-link.active:hover {
+    background-color: #b71c1c !important;
+    color: #ffffff !important;
+}
+
+.nav-pills .nav-link {
+    color: #e0e0e0 !important;
+    border-radius: 6px;
+    margin-bottom: 0.25rem;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #d32f2f !important; /* rojo */
+    color: #ffffff !important;
+}
+
+/* ===== Cards ===== */
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid #2f2f2f;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    color: #e0e0e0;
+}
+
+.card h5 {
+    color: #9e9e9e;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card h3 {
+    color: #ffb300; /* amarillo */
+}
+
+/* ===== Upload box ===== */
+.upload-box {
+    border: 2px dashed #ff8f00; /* naranja */
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    cursor: pointer;
+}
+
+.upload-box:hover {
+    background-color: #262626;
+    border-color: #ffb300;
+}
+
+/* ===== DataTable (dash_table) ===== */
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+    background-color: #000000 !important;
+    color: #ffb300 !important;
+    font-weight: bold;
+    border: 1px solid #2a2a2a !important;
+}
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #2a2a2a !important;
+}
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td.focused {
+    background-color: #2a2a2a !important;
+    outline: 1px solid #d32f2f !important;
+}
+
+/* ===== Dropdowns ===== */
+.Select-control {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333333 !important;
+    color: #e0e0e0 !important;
+}
+
+.Select-menu-outer {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333333 !important;
+}
+
+.Select-option {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+
+.Select-option:hover {
+    background-color: #d32f2f !important;
+    color: #ffffff !important;
+}
+
+.Select-value-label {
+    color: #e0e0e0 !important;
+}
+
+/* ===== Alerts ===== */
+.alert-warning {
+    background-color: #332a00;
+    border-color: #ffb300;
+    color: #ffd54f;
+}
+
+.alert-info {
+    background-color: #1a2630;
+    border-color: #90caf9;
+    color: #bbdefb;
+}
+
+/* ===== Botones ===== */
+.btn-primary {
+    background-color: #d32f2f;
+    border-color: #d32f2f;
+}
+
+.btn-primary:hover {
+    background-color: #b71c1c;
+    border-color: #b71c1c;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444444;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff8f00;
+}
+
+/* ===== Encabezado del sidebar ===== */
+.sidebar-header {
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-brand-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #000000;
+    background-color: #ffb300; /* amarillo */
+    padding: 2px 8px;
+    border-radius: 3px;
+    margin-bottom: 0.75rem;
+}
+
+.sidebar-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #f5f5f5;
+    margin: 0 0 0.4rem 0;
+}
+
+.sidebar-subtitle {
+    font-size: 0.78rem;
+    line-height: 1.35;
+    color: #9e9e9e;
+    margin: 0;
+}
+
+.sidebar-divider {
+    border-color: #d32f2f; /* rojo */
+    margin: 1rem 0;
+    opacity: 0.7;
+}

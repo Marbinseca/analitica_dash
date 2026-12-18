@@ -1,0 +1,45 @@
+# Entorno virtual de UV
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Dash / Flask
+*.log
+instance/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.old
+
+# Datos locales (si aplica)
+data/*.csv
+*.xlsx
+
+# Requirements generado para despliegue
+requirements.txt
