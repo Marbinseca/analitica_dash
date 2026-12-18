@@ -6,9 +6,14 @@ Permite cargar un archivo CSV, explorar estadísticas descriptivas, generar grá
 
 ---
 
-# Acceso a la aplicación en línea
+# 🚀 Acceso a la aplicación en línea
 
-URL de producción (Plotly Cloud): https://TU_APP.plotly.app
+### 📊 Analítica Dash — Visualización interactiva de datos
+
+¿Listo para explorar los datos? Haz clic en la imagen para abrir la aplicación directamente en tu navegador:
+
+👉 **[Haz clic aquí para abrir la aplicación](https://8d8e92b9-9412-45bc-87ad-771581b195d3.plotly.app/)**
+
 
 ---
 
